@@ -203,16 +203,16 @@ Terminal-based C++ application for coaches and players to manage rosters, traini
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-git-master-me-0de5.vercel.app/api?username=BhamSaath&show_icons=true&theme=dark&border_color=0176D3&title_color=C9A84C&icon_color=0176D3&hide_border=false&rank_icon=github&cache_seconds=86400" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-git-master-me-0de5.vercel.app/api/top-langs/?username=BhamSaath&theme=dark&border_color=0176D3&title_color=C9A84C&layout=compact&langs_count=6&cache_seconds=86400" height="170" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BhamSaath&show_icons=true&theme=dark&border_color=0176D3&title_color=C9A84C&icon_color=0176D3&hide_border=false&rank_icon=github&cache_seconds=86400" height="170" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BhamSaath&theme=dark&border_color=0176D3&title_color=C9A84C&layout=compact&langs_count=6&cache_seconds=86400" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=BhamSaath&theme=dark&border=0176D3&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=0176D3&dates=aaaaaa" width="520" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=BhamSaath&theme=dark&border=0176D3&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=0176D3&dates=aaaaaa&v=2" width="520" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhamSaath&theme=github_dark" width="720" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhamSaath&theme=github_dark&v=2" width="720" alt="Profile Details" />
 </div>
 
 ---
