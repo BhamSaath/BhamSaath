@@ -210,7 +210,10 @@ Terminal-based C++ application for coaches and players to manage rosters, traini
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=BhamSaath&theme=dark&border=0176D3&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=0176D3&dates=aaaaaa&v=2" width="520" alt="GitHub Streak" />
 </div>
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vn7n24fzkq&theme=holi)
+<div align="center">
+  <img src="
+https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vn7n24fzkq&theme=holi" width="520" alt="GitHub Streak" />
+</div>
 
 ---
 
