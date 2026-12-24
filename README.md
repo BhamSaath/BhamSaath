@@ -211,10 +211,6 @@ Terminal-based C++ application for coaches and players to manage rosters, traini
   <img src="https://streak-stats.demolab.com?user=BhamSaath&theme=dark&border=0176D3&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=0176D3&dates=aaaaaa&v=2" width="520" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhamSaath&theme=github_dark&v=2" width="720" alt="Profile Details" />
-</div>
-
 ---
 
 ## 🏆 Certifications
@@ -261,7 +257,4 @@ If you're building something interesting — I want to help build it.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1C1E,50:0176D3,100:0b0c10&height=120&section=footer" width="100%"/>
 
-</div>
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BhamSaath&bg_color=0d1117&color=C9A84C&line=0176D3&point=C9A84C&area=true&hide_border=false&border_color=0176D3" width="720" alt="Activity Graph" />
 </div>
