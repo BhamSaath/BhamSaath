@@ -262,3 +262,6 @@ If you're building something interesting — I want to help build it.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1C1E,50:0176D3,100:0b0c10&height=120&section=footer" width="100%"/>
 
 </div>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BhamSaath&bg_color=0d1117&color=C9A84C&line=0176D3&point=C9A84C&area=true&hide_border=false&border_color=0176D3" width="720" alt="Activity Graph" />
+</div>
