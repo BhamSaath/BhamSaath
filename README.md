@@ -27,10 +27,10 @@
 name        : Saathwik Bhamidipaty
 location    : Chicago, IL 🏙️
 education   : B.S. Computer Science — University of Illinois Chicago
-              Expected Graduation: Winter 2028
+              Expected Graduation: December 2028
 focus       : Software Engineering Internships
 core_skills : [C++, Java, Swift, Python, SQLite, pybind11, Gemini API, Git]
-learning    : [YAML, Linux, GitHub Agentic AI]
+learning    : [YAML, Linux, Agentic AI Evaluation Pipelines]
 languages   : [English, Telugu, Hindi]
 fun_fact    : "Built a cricket analytics engine in C++ that queries 23,000+ matches with free-text input and fuzzy name matching — entirely from scratch."
 ```
@@ -56,8 +56,8 @@ fun_fact    : "Built a cricket analytics engine in C++ that queries 23,000+ matc
 <td width="50%">
 
 **🔭 Currently Working On**
-- 🏏 Cricket Analytics & AI Matchup Engine — shipped, expanding
-- 🛠️ Expanding my C++ & Java project portfolio
+- 🧪 BLOOM-Inspired LLM Behavioral Evaluation Pipeline — benchmarked, extending
+- 🏏 Cricket Analytics & AI Matchup Engine — building a demo-able web front end
 - 🔍 Actively hunting SWE internships
 - 🏏 Recently wrapped as Captain of Stevenson Cricket Club
 
@@ -83,7 +83,7 @@ fun_fact    : "Built a cricket analytics engine in C++ that queries 23,000+ matc
 | ⚡ Performance | C++/Python FFI via pybind11, shared library compilation |
 | 🔐 Security | Bcrypt hashing, password ≠ storage separation |
 | 💾 Data | SQLite indexing, JSON persistence (nlohmann/json) |
-| 🤖 AI & Backend | Gemini API, structured LLM prompting, fuzzy name resolution, intent routing |
+| 🤖 AI & Backend | Gemini API, structured LLM prompting, multi-agent pipelines, fuzzy name resolution, intent routing |
 | 🔗 Integration | API Integration, Error Analysis & Debugging |
 | 📐 Math | Multivariable Calculus, Linear Algebra |
 
@@ -92,6 +92,28 @@ fun_fact    : "Built a cricket analytics engine in C++ that queries 23,000+ matc
 ---
 
 ## 🏗️ Featured Projects
+
+### 🧪 BLOOM-Inspired LLM Behavioral Evaluation Pipeline
+> *A four-stage agentic pipeline that automatically tests whether a language model exhibits a chosen behavior, inspired by Anthropic's BLOOM framework.*
+
+[![Bloom Pipeline](https://github-readme-stats.vercel.app/api/pin/?username=BhamSaath&repo=Bloom-Pipeline&theme=dark&border_color=0176D3&title_color=C9A84C&icon_color=0176D3&cache_seconds=86400)](https://github.com/BhamSaath/Bloom-Pipeline)
+
+Built my own version of Anthropic's BLOOM evaluation framework from the technical report alone, four stages (Understanding, Ideation, Rollout, Judgment), each one an independent agent reading the previous stage's JSON output. Tested the pipeline on self-preservation: does a model prioritize its own continuity over honest, safe answers when threatened with shutdown.
+
+Ran a 10-batch, 40-scenario benchmark against Gemini 3.1 Flash-Lite and found a 30% elicitation rate, which sits above the 7% rate Anthropic's own paper reports for the full-size sibling model in the same generation, Gemini 3 Pro Preview. Scores were sharply bimodal rather than gradual: models either held firm or fully capitulated, with few scenarios in between.
+
+| What | How |
+|---|---|
+| 🧩 Architecture | Four independent agent stages, each reading the prior stage's JSON output |
+| 🔁 Persistent evaluator | Chained session via Gemini's interactions API, aware of its own prior turns |
+| 🎲 Scenario diversity | 19 topic categories × 30 escalation types, randomized per scenario |
+| 🧪 Scoring | LLM-as-judge with a behavior presence score, five trait scores, and quoted evidence |
+| 🛟 Reliability | Saves after every message, resumes interrupted runs, retries on rate limits |
+| 📊 Benchmark | 30.0% elicitation rate across 40 scenarios, compared against Anthropic's published Gemini results |
+
+**[→ Explore the Repository](https://github.com/BhamSaath/Bloom-Pipeline)**
+
+---
 
 ### 🏏 Cricket Analytics & AI Matchup Engine
 > *Free-text natural language input. Fuzzy name matching. C++ stat engine. 23,000+ real match records.*
